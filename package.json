@@ -1,0 +1,33 @@
+{
+  "name": "recent-project-checker",
+  "version": "0.1.0",
+  "description": "Estimate recently used projects from shell history and show restart-ready candidates.",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "recent-project-checker": "./src/cli.js",
+    "recent-projects": "./src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "biome check src tests",
+    "format": "biome format src tests"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cli",
+    "history",
+    "project",
+    "resume",
+    "node"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@biomejs/biome": "^1.8.3"
+  }
+}
