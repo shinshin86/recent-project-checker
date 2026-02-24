@@ -1,6 +1,6 @@
 # recent-project-checker
 
-![Logo](./images/logo.png)
+![Logo](https://github.com/shinshin86/recent-project-checker/raw/main/images/logo.png)
 
 Estimate recently used projects from shell history and show a ranked list to quickly resume work.
 

@@ -1,6 +1,6 @@
 # recent-project-checker
 
-![Logo](./images/logo.png)
+![Logo](https://github.com/shinshin86/recent-project-checker/raw/main/images/logo.png)
 
 シェル履歴から最近作業していたプロジェクトを推定し、再開しやすい順にランキング表示する CLI ツールです。
 
