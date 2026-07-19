@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 import { extractDirsFromCmd } from "./extract/dirs.js";
 import { formatJson, formatText } from "./format/output.js";
@@ -735,7 +736,18 @@ export async function runFromArgs(argv = process.argv.slice(2)) {
 	return 0;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+function isDirectRun() {
+	if (!process.argv[1]) {
+		return false;
+	}
+	try {
+		return fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url));
+	} catch {
+		return false;
+	}
+}
+
+if (isDirectRun()) {
 	(async () => {
 		try {
 			const code = await runFromArgs(process.argv.slice(2));
