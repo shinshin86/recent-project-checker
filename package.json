@@ -1,6 +1,6 @@
 {
   "name": "recent-project-checker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Estimate recently used projects from shell history and show restart-ready candidates.",
   "type": "module",
   "main": "src/cli.js",
